@@ -780,7 +780,7 @@ pre,
 }
 .log-row {
   display: grid;
-  grid-template-columns: 62px 46px minmax(0, 1fr) 92px;
+  grid-template-columns: 62px 46px minmax(0, 1fr) 108px;
   gap: 10px;
   padding: 6px 12px;
   border-radius: 8px;
@@ -812,6 +812,15 @@ pre,
   font-weight: 700;
   font-size: 0.7rem;
   letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+@media (max-width: 520px) {
+  .log-row {
+    grid-template-columns: 46px minmax(0, 1fr) 108px;
+  }
+  .log-row .t {
+    display: none;
+  }
 }
 .console__foot {
   display: flex;
